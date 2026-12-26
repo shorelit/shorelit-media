@@ -68,3 +68,66 @@ Para regenerar: `python3 build.py [01 02 03 04]` (textos y clips en `piezas.py`)
 - Vídeo 04: fuente en una sola caja; mujer pensativa y hombre tomando notas en vez de la pareja en albornoz; cierre con casas blancas sobre el mar.
 - Carrusel 01: fuera el papel en cirílico y los tiques; ahora agenda, visita, puerta con llave, dos calculadoras y calendario. Carrusel 02: billetes de euro, terraza con mar y mapa de Europa. Carrusel 03: portada desde el avión con el texto nuevo, calendario en la lámina 2 y salón terminado en la 5.
 - Descartados al mirar a tamaño completo: 14609096 (precios en dólares), 9335380 (teclado cirílico), 13606911 (logo de aerolínea), 5928085 (marcas de tienda), 7646693 (actores del piloto).
+
+# Tanda 05-09 (para publicar del 14 al 31 de enero; hecha el 26 dic 2026)
+Definidas en `piezas2.py`; regenerar con `python3 build.py 05 06 07 08 09`. Vídeo real en todas las escenas salvo una foto en 09. Degradado suave del piloto, texto arriba. Sonoridad medida: -16,4 / -16,2 / -15,8 / -15,9 / -15,9 LUFS. Carruseles de 6 láminas.
+
+## 05 · ES · Y quién lo va a comprar? (vídeo rehecho; el carrusel es el de 02, sin cambios)
+- Vídeo (24,2 s): `05/2027-01_reel_quien-lo-va-a-comprar_v2.mp4` · Música: andriig-calm-calm-music-632887 · Cierre crema.
+- Guion (aprobado): El propietario te pregunta: y quién lo va a comprar? / Y tú contestas «hay mucha demanda». / Y si la llevaras apuntada? / Un comprador pide en tu chat lo que no tienes. / Shorelit lo apunta: qué busca y en qué idioma. / Es tu mapa de demanda. Llévalo a la próxima captación.
+- Texto para publicar: el de 02 (ver arriba).
+- Clips Pexels (6 de 6 vídeo): 8279903 (propietario en su porche), 6804705, 5975257, 6785616 (manos en portátil, la única de la tanda), 6550131, 8069046.
+- Carrusel: `02/2027-01_carrusel_no-compro-pero-dejo-algo_1..7.jpg`.
+
+## 06 · ES · Un sábado de visitas, por horas
+- Tema: el día del agente contado con horas; mientras conduce a la tercera visita, alguien escribe en la web.
+- Gancho: «09:00 Café. Hoy, tres visitas.» (la hora en grande, estructura de reloj)
+- Vídeo (24,4 s): `06/2027-01_reel_sabado-de-visitas.mp4` · Música: paulyudin-calm-corporate-business-153895 · Cierre sobre foto.
+- Guion: 09:00 Café. Hoy, tres visitas. / 10:00 La primera. Llaves. / 11:30 La segunda. / 13:00 Carretera a la tercera. / 13:10 Alguien escribe en tu web. En neerlandés. / 13:11 Shorelit le contesta. Tú, al volante. / 19:00 Lees el resumen. En español. / A qué hora te escriben a ti?
+- Carrusel: `06/2027-01_carrusel_viernes-antes-del-sabado_1..6.jpg` («Mañana, sábado de visitas. Hoy es viernes.»)
+- Texto vídeo: Un sábado cualquiera: café, llaves, tres visitas y carretera entre una y otra. A las 13:10 alguien escribe en tu web, en neerlandés, y tú vas conduciendo. Shorelit le contesta en su idioma en el chat de tu web y te deja el resumen en español para cuando pares. A qué hora te escriben a ti?
+- Texto carrusel: El sábado de visitas se gana el viernes por la tarde. Cuatro cosas que dejar hechas hoy. Qué se te olvida siempre?
+- Fuente: sin datos externos.
+- Clips Pexels: 17422066, 7986204, 7817209, 19927386 (matrícula desenfocada), 12692032 (manos tecleando, sin cara), 4607429 (volante), 15867059. Fotos carrusel: fotograma de 7986204 (portada), 18053699, 30820123, 6170644, 31405933; cierre 19084160.
+
+## 07 · ES · El piso que lleva meses sin moverse
+- Tema: antes de bajar el precio otra vez, leer qué preguntaron los que escribieron y no vinieron.
+- Gancho: «Lleva meses publicado. Y ahí sigue.»
+- Vídeo (24,2 s): `07/2027-01_reel_meses-sin-moverse.mp4` · Música: leberch-corporate-calm-603150 · Cierre turquesa.
+- Guion: Lleva meses publicado. Y ahí sigue. / Lo miran. Nadie viene. / Y tú piensas: bajo el precio otra vez? / Antes, lee qué preguntaron. Shorelit te deja el resumen. / Igual no era el precio. Igual era el ascensor. / Ahora sabes qué cambiar. / Qué te preguntan siempre del piso que no se mueve?
+- Carrusel: `07/2027-01_carrusel_antes-de-bajar-el-precio_1..6.jpg` («Meses publicado. Antes de bajar el precio.»)
+- Texto vídeo: Hay pisos que llevan meses publicados y la primera idea siempre es bajar el precio. Antes, mira qué preguntaron los que escribieron y no vinieron. Shorelit atiende el chat de tu web y te deja el resumen de cada conversación en español. Igual no era el precio. Igual era el ascensor. Qué te preguntan siempre del piso que no se mueve?
+- Texto carrusel: Antes de tocar el precio, cuatro preguntas que conviene hacerse. Qué fue lo que desatascó tu último piso difícil?
+- Fuente: sin datos externos.
+- Clips Pexels: 10308537, 3555398, 7263300, 5923345, 4354919 (indicador de ascensor), 14976066 (balcón con cortinas, sin gente). Fotos carrusel: 28460196, 28951258, 15172242, 3791159, 22042390.
+
+## 08 · EN (GB) · What a buyer hears when nobody answers (humor seco)
+- Tema: lo que «oye» el comprador que escribe en domingo: una silla vacía, el mar, un reloj.
+- Gancho: «Sunday. A buyer writes to your agency.»
+- Vídeo (22,0 s): `08/2027-01_reel_what-a-buyer-hears.mp4` · Música: nastelbom-corporate-corporate-music-602519 · Cierre azul marino. Escenas más cortas en el centro.
+- Guion: Sunday. A buyer writes to your agency. / Here is what they hear back. / Still listening. / Any minute now. / By Monday, they may have written to someone else. / Shorelit answers on your website chat. Sundays included. / What does your Sunday reply sound like?
+- Carrusel: `08/2027-01_carrusel_auto-replies_1..6.jpg` («Four auto-replies buyers no longer believe.»)
+- Texto vídeo: A buyer writes on Sunday. What they hear back: an empty chair, the sea, a clock. By Monday they may have written to someone else. Shorelit answers on your website chat in the buyer's language, Sundays included, and leaves you a summary in Spanish. What does your Sunday reply sound like?
+- Texto carrusel: Four auto-replies your buyers have read a hundred times, and what each one sounds like from the other side. Which one is on your website right now?
+- Fuente: sin datos externos.
+- Clips Pexels: 12908928, 9655673, 856591, 7033607, 5631762, 854116. Fotos carrusel: fotograma de 9655673, 25025057, 19084160, 16443429 (San Sebastián), 9480111 (impreso en blanco).
+
+## 09 · DESCARTADA por el coordinador (archivos en 09/, no publicar)
+
+### 09 (descartada) · The buyer who comes back in February
+- Tema: el comprador que dijo «we'll think about it» vuelve; si escribió por el chat, el resumen está guardado.
+- Gancho: «January: “We'll think about it.”»
+- Vídeo (24,2 s): `09/2027-01_reel_back-in-february.mp4` · Música: joyinsound-calm-corporate-background-music-399302 · Cierre crema.
+- Guion: January: “We'll think about it.” / February: they are back. / Do you remember what they asked for? / The lift? The terrace? The budget? / If they wrote on your website chat, Shorelit left you the summary. In Spanish. / So February starts where January stopped. / How do you keep track of January's buyers?
+- Carrusel: `09/2027-01_carrusel_write-in-february_1..6.jpg` («Quiet in January. Write in February.»)
+- Texto vídeo: “We'll think about it” in January often means “see you in February”. The question is whether you remember what they asked for. If they wrote on your website chat, Shorelit left you a summary of the conversation, in Spanish. How do you keep track of January's buyers?
+- Texto carrusel: They went quiet in January. Four lines that make it easy for them to reply in February. What is your best line for reopening a chat?
+- Fuente: sin datos externos. Ojo: «often means» es una opinión, no un dato; si molesta, quitar la primera frase.
+- Clips Pexels: 4828608, 5638142, 6177794, 7560165, 8725948; una foto con zoom: 3791159. Fotos carrusel: 18158408, 18343399, 34647374, 17220587, 30042367.
+
+## Retoques finales 05-08 (26 dic 2026)
+- 05: la escena «hay mucha demanda» baja 110 px para que el texto no pise la frente.
+- 06: 13:00 con el coche más lejos y la matrícula desenfocada; 13:10 manos tecleando sin cara (12692032); 13:11 volante (4607429) en vez de la mujer del sofá; portada del carrusel con las llaves del vídeo (sin la marca CISA).
+- 07: última escena cambiada por un balcón con cortinas y mar, sin gente.
+- 08: lámina 5 del carrusel con un impreso en blanco en vez del planificador semanal.
+- «13:11 Shorelit le contesta» confirmado por el coordinador (responde en unos 20 segundos).
