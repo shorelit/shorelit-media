@@ -1,0 +1,8 @@
+# Estilo «imágenes reales» (aprobado por Ivan el 26 dic 2026)
+Trozos de vídeo y fotos reales de Pexels, degradado oscuro arriba, titular grande Sora con la segunda línea en coral o amarillo que entra a los 0,9 s, una idea por escena (3-5 s), cierre turquesa con pregunta y logo.
+- `get.sh ID`: descarga un vídeo de Pexels por su número (el que va al final de pexels.com/video/...-ID/). Fotos: https://images.pexels.com/photos/ID/pexels-photo-ID.jpeg?auto=compress&cs=tinysrgb&w=1600
+- Buscar los ID con WebSearch limitado a pexels.com. www.pexels.com no se abre desde la consola; videos. e images.pexels.com sí.
+- `r.py`: textos y láminas (Playwright). `v.sh`: montaje. Cambiar rutas, textos, clips y tiempos; las fuentes y el logo están en shorelit/demo, web/public.
+- Antes de dar por buena una pieza: mirar fotogramas de cada escena. Fallos ya vistos: marcas visibles en portátiles o rótulos, objetos raros en la mesa, texto sobre caras, letra pequeña de menos de 30 px, paisaje nórdico en un piso «de costa», dato mal formulado, prometer una visita cerrada (Shorelit la propone).
+- Si el lugar no es el que se nombra: «Imágenes de archivo». Música: carpeta audio/.
+Clips usados en el piloto: 15117440, 8947454, 14388911, 4065629, 8814190, 7646611. Fotos: 8807710, 17653072, 31871398, 33739349, 4093855, 7489096.
