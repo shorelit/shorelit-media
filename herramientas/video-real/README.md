@@ -10,3 +10,5 @@ Clips del 29 dic: 6829913, 6786427, 7550765, 7970349. Fotos: 4159683, 28436094, 
 
 Clips del 30 dic: 31819589 (Mallorca), 15044558 (Valencia), 30181390 (Tenerife), 34157668 (Málaga), 8255948, 6781972. Fotos: 38055507 (Cartagena: difuminar rótulos), 13114931, 6396082, 2871008, 9510769; fotograma de 19733605 (Garachico).
 Vídeos nuevos de Pexels que get.sh no encuentra (404): abrir la página del vídeo con WebFetch y pedir la URL exacta de videos.pexels.com (sale en el enlace «Edit in Canva»); esa sí se descarga con curl.
+
+Clips del 31 dic: 28159919 (torre del reloj de la Puerta del Sol, Madrid), 12806807 (uvas), 7560581, 4354915 (ascensor), 6964247, 5534310 (perro), 8292929 (llaves), 14875800 (fuegos). Fotos: 1626664 (uvas en la mesa), 10135395 (perro en balcón). Truco: si el texto tapa lo importante, bajar el clip 480 px y rellenar arriba con su reflejo bajo el degradado.
