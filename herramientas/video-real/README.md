@@ -12,3 +12,6 @@ Clips del 30 dic: 31819589 (Mallorca), 15044558 (Valencia), 30181390 (Tenerife),
 Vídeos nuevos de Pexels que get.sh no encuentra (404): abrir la página del vídeo con WebFetch y pedir la URL exacta de videos.pexels.com (sale en el enlace «Edit in Canva»); esa sí se descarga con curl.
 
 Clips del 31 dic: 28159919 (torre del reloj de la Puerta del Sol, Madrid), 12806807 (uvas), 7560581, 4354915 (ascensor), 6964247, 5534310 (perro), 8292929 (llaves), 14875800 (fuegos). Fotos: 1626664 (uvas en la mesa), 10135395 (perro en balcón). Truco: si el texto tapa lo importante, bajar el clip 480 px y rellenar arriba con su reflejo bajo el degradado.
+
+Clips del 1 ene: 5274078 (calle de Londres: matrículas, logo de furgoneta y rótulo difuminados), 34770607 (Berlín: matrículas difuminadas), 7251015 (mujer con móvil en tranvía; usar desde 7,5 s, antes sale un anuncio en polaco). Fotos: 10296291, 14589881 (anuncio del autobús difuminado) y 4803655 (Tower Bridge), 28733346 (Múnich), 10597608 y 35448862 (roscón), 38492358 (barco en Ámsterdam: rótulo borrado), 18800461 (Ámsterdam), 19284574 (Berlín), 32161486 (17 de mayo en Oslo). No usar 12703243: teclado cirílico.
+`difuminar.py MODO ENTRADA SALIDA`: difumina matrículas y rótulos que se mueven, con puntos por tiempo (cambiar T y P en cada clip).
