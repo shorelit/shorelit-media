@@ -15,3 +15,6 @@ Clips del 31 dic: 28159919 (torre del reloj de la Puerta del Sol, Madrid), 12806
 
 Clips del 1 ene: 5274078 (calle de Londres: matrículas, logo de furgoneta y rótulo difuminados), 34770607 (Berlín: matrículas difuminadas), 7251015 (mujer con móvil en tranvía; usar desde 7,5 s, antes sale un anuncio en polaco). Fotos: 10296291, 14589881 (anuncio del autobús difuminado) y 4803655 (Tower Bridge), 28733346 (Múnich), 10597608 y 35448862 (roscón), 38492358 (barco en Ámsterdam: rótulo borrado), 18800461 (Ámsterdam), 19284574 (Berlín), 32161486 (17 de mayo en Oslo). No usar 12703243: teclado cirílico.
 `difuminar.py MODO ENTRADA SALIDA`: difumina matrículas y rótulos que se mueven, con puntos por tiempo (cambiar T y P en cada clip).
+
+Clips del 2 ene: 12890902 (Lisboa desde el aire; tiene cortes internos en 22,8, 28,2, 35,2, 40,2 y 44,8 s: elegir tramos entre ellos), 31366732 (Praça do Comércio), 19909760 y 19909754 (calles de Lisboa: rótulos de comercios, usarlos solo desenfocados), 7578843, 5657775 (parejas; bajados 680 px bajo fondo azul marino), 7196309 (libreta). Fotos: 16343720, 19513614, 34440892 (Lisboa), 12676356 (Oporto), 7218514 (pareja; logo del portátil borrado). No usar 15250414: tranvía de Oporto con anuncio.
+Si el dato es de un área metropolitana, decir «Greater Lisbon», no «Lisbon»: el municipio tiene otra cifra.
